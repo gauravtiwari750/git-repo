@@ -1,0 +1,20 @@
+:root {
+  --bg: #fbfbff;
+  --card: #fff;
+  --muted: #666;
+  --accent: #0366d6;
+}
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+  color: #0b1a2b;
+}
+
+@import "./App.css";
